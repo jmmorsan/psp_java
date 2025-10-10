@@ -1,4 +1,4 @@
-package psp;
+package com;
 //Utils.java
 import java.util.*;
 public class Utils {
@@ -13,9 +13,15 @@ public class Utils {
                         	: Arrays.asList("sh","-c",cmd);
  	}
  	
+	  public static void imprimeArgs(String[] args) {
+		for(String arg : args) {
+			System.out.print(arg + " ");
+		}
+ 	
  	/*
  	public static void main(String [] args) {
  		System.out.println(System.getProperty("os.name"));
  	}*/
  
+	  }
 }
