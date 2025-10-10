@@ -54,7 +54,6 @@ public class Ej2_Menu {
              }
 		
 			if (opcion >= 1 && opcion <= 4) {
-				// Aquí usamos tu Utils.sh() exactamente como está definido (devuelve List<String>)
 				int return_code = new ProcessBuilder(Utils.sh(comando))
 						.inheritIO() // muestra la salida directamente en la consola
 						.start()
